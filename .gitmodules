@@ -1,0 +1,9 @@
+[submodule "SunsetMC"]
+	path = SunsetMC
+	url = https://github.com/ProjectSunset/SunsetMC.git
+[submodule "SunsetHypervisor"]
+	path = SunsetHypervisor
+	url = https://github.com/ProjectSunset/SunsetHypervisor.git
+[submodule "SunsetDashboard"]
+	path = SunsetDashboard
+	url = https://github.com/ProjectSunset/SunsetDashboard.git
